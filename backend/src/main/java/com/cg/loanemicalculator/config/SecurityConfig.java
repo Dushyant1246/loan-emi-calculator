@@ -1,8 +1,5 @@
 package com.cg.loanemicalculator.config;
 
-
-
-
 import com.cg.loanemicalculator.util.JwtAuthenticationEntryPoint;
 import com.cg.loanemicalculator.util.JwtRequestFilter;
 import org.springframework.beans.factory.annotation.Autowired;
